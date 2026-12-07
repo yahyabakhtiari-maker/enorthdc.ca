@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a Quote | EverNorth Design and Construction</title>
+<meta name="description" content="Request a quote for restoration, renovation or permit work.">
+<link rel="canonical" href="https://enorthdc.ca/contact.html">
+<meta property="og:title" content="Request a Quote | EverNorth Design and Construction">
+<meta property="og:description" content="Request a quote for restoration, renovation or permit work.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://enorthdc.ca/contact.html">
+<meta name="theme-color" content="#14232f">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="EverNorth Design and Construction home"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="currentColor"/><path d="M9 29V11h6l10 12V11h6v18h-6L15 17v12z" fill="var(--accent)"/></svg><span class="brand-text"><strong>EverNorth</strong> Design and Construction</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu" aria-label="Menu"><span></span><span></span><span></span></button>
+    <nav id="menu" class="nav" aria-label="Main">
+      <ul><li><a href="index.html">Home</a></li><li><a href="restoration.html">Restoration</a></li><li><a href="design.html">Design & Permits</a></li><li><a href="projects.html">Projects</a></li><li><a href="about.html">About</a></li></ul>
+      <a class="btn btn-accent nav-cta" href="contact.html">Request a quote</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="page-head"><div class="wrap">
+  <p class="kicker">Contact</p><h1>Request a quote</h1><p class="lead">Tell us about the property and the work. We will reply with next steps.</p>
+</div></section>
+<section class="section"><div class="wrap two contact">
+  <form id="quote" class="form" novalidate>
+    <div class="row">
+      <label>Name<input name="name" required autocomplete="name"></label>
+      <label>Phone<input name="phone" type="tel" autocomplete="tel"></label>
+    </div>
+    <label>Email<input name="email" type="email" required autocomplete="email"></label>
+    <label>What do you need?
+      <select name="service" id="service">
+        <option value="">Choose a service</option>
+        <option value="concrete">Concrete repair</option>
+        <option value="waterproofing">Waterproofing</option>
+        <option value="roofing">Roofing</option>
+        <option value="asphalt">Asphalt</option>
+        <option value="envelope">Building envelope</option>
+        <option value="interiors">Interior renovation</option>
+        <option value="permits">Permit application</option>
+        <option value="other">Something else</option>
+      </select>
+    </label>
+    <label>Property address or area<input name="address" autocomplete="street-address"></label>
+    <label>Tell us more<textarea name="message" rows="5"></textarea></label>
+    <button class="btn btn-accent btn-lg" type="submit">Send request</button>
+    <p class="muted small" id="formnote">This opens your email app with your request filled in, addressed to info@enorthdc.ca.</p>
+  </form>
+  <aside class="panel">
+    <h3>Prefer to email?</h3>
+    <p><a href="mailto:info@enorthdc.ca">info@enorthdc.ca</a></p>
+    <h3>What to include</h3>
+    <ul class="ticks">
+      <li>The kind of work you need</li>
+      <li>Where the property is</li>
+      <li>Photos of the problem, if you have them</li>
+      <li>Any deadline you are working to</li>
+    </ul>
+  </aside>
+</div></section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div>
+      <a class="brand brand-foot" href="index.html"><svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="6" fill="currentColor"/><path d="M9 29V11h6l10 12V11h6v18h-6L15 17v12z" fill="var(--accent)"/></svg><span class="brand-text"><strong>EverNorth</strong> Design and Construction</span></a>
+      <p class="muted">Restoration, renovation and permit services from one accountable team.</p>
+    </div>
+    <div>
+      <h4>Restoration</h4>
+      <ul>
+        <li><a href="restoration.html#concrete">Concrete repair</a></li>
+        <li><a href="restoration.html#waterproofing">Waterproofing</a></li>
+        <li><a href="restoration.html#roofing">Roofing</a></li>
+        <li><a href="restoration.html#asphalt">Asphalt</a></li>
+        <li><a href="restoration.html#envelope">Building envelope</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Design</h4>
+      <ul>
+        <li><a href="design.html#interiors">Interior renovations</a></li>
+        <li><a href="design.html#permits">Permit applications</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <ul>
+        <li><a href="mailto:info@enorthdc.ca">info@enorthdc.ca</a></li>
+        <li><a href="contact.html">Request a quote</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap legal">&copy; <span id="yr">2026</span> EverNorth Design and Construction. All rights reserved.</div>
+</footer>
+<script src="main.js"></script>
+</body>
+</html>
